@@ -1,0 +1,20 @@
+{
+  "name": "semble",
+  "package": "semble",
+  "version": "1.0.0",
+  "title": "مكتبة semble — مكتبة semble للغة APL للغة APL",
+  "description": "مكتبة semble للغة APL. كلمات عربية للغة APL تلف حزمة semble.",
+  "entry": "semble_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "semble"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "semble"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-semble"
+}
